@@ -1,7 +1,7 @@
 {
   "expo": {
-    "name": "hearthstone-circle-mobile",
-    "slug": "hearthstone-circle-mobile",
+    "name": "kinder-mobile",
+    "slug": "kinder-mobile",
     "version": "1.0.0",
     "orientation": "portrait",
     "icon": "./assets/icon.png",
@@ -21,10 +21,16 @@
         "backgroundColor": "#ffffff"
       },
       "edgeToEdgeEnabled": true,
-      "predictiveBackGestureEnabled": false
+      "predictiveBackGestureEnabled": false,
+      "package": "com.pridhvikinder.kindermobile"
     },
     "web": {
       "favicon": "./assets/favicon.png"
+    },
+    "extra": {
+      "eas": {
+        "projectId": "ad02d34a-c16d-4579-9551-7c6a8bcacdc8"
+      }
     }
   }
 }
